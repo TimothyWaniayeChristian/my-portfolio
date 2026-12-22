@@ -12,6 +12,7 @@ export default function Navbar() {
         { name: "Resume", path: "/resume" },
         { name: "Skills", path: "/skills" },
         { name: "Projects", path: "/projects" },
+        { name: "Blog", path: "/blog" },
         { name: "Contact", path: "/contact" },
     ];
 
@@ -24,7 +25,7 @@ export default function Navbar() {
                 </NavLink>
 
                 {/* Desktop Nav */}
-                <div className="hidden md:flex space-x-8 text-sm font-medium">
+                <div className="hidden xl:flex space-x-8 text-sm font-medium">
                     {navItems.map((item) => (
                         <NavLink
                             key={item.name}
@@ -48,7 +49,7 @@ export default function Navbar() {
                 {/* Hire Me */}
                 <NavLink
                     to="/contact"
-                    className="hidden md:block bg-pink-600 hover:bg-pink-700 px-4 py-2 rounded-lg font-medium transition duration-300"
+                    className="hidden xl:block bg-pink-600 hover:bg-pink-700 px-4 py-2 rounded-lg font-medium transition duration-300"
                 >
                     Hire Me
                 </NavLink>
@@ -56,7 +57,7 @@ export default function Navbar() {
                 {/* Mobile Menu Toggle */}
                 <button
                     onClick={() => setOpen(!open)}
-                    className="md:hidden text-pink-500 focus:outline-none transition duration-300 hover:text-white"
+                    className="xl:hidden text-pink-500 focus:outline-none transition duration-300 hover:text-white"
                 >
                     {open ? <X size={24} /> : <Menu size={24} />}
                 </button>
@@ -64,7 +65,7 @@ export default function Navbar() {
 
             {/* ===== Mobile Menu (Animated) ===== */}
             <div
-                className={`md:hidden bg-black border-t border-gray-800 overflow-hidden transition-all duration-500 ease-in-out ${open ? "max-h-96 opacity-100 py-4" : "max-h-0 opacity-0 py-0"
+                className={`xl:hidden bg-black border-t border-gray-800 overflow-hidden transition-all duration-500 ease-in-out ${open ? "max-h-96 opacity-100 py-4" : "max-h-0 opacity-0 py-0"
                     }`}
             >
                 <div className="flex flex-col items-center space-y-4 text-sm transition duration-300">
