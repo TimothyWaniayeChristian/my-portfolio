@@ -11,6 +11,15 @@ export default function Projects() {
 
     const projects = [
         {
+            id: 4,
+            title: "Welile School of AI",
+            category: "E-learning Platform / AI Education",
+            description:
+                "Welile School of AI is an online school that teaches practical AI and digital skills through 25 free courses that work on any smartphone. Learners can watch or listen to lessons, join live classes, take quizzes, and earn certificates that can be verified online. I work on the platform as a full-stack developer, building the learner site, exams and certificates, and the admin and agent portals with React, TypeScript, Node.js, and Supabase.",
+            image: "/images/welile.jpg",
+            link: "https://www.welileschoolofai.org/",
+        },
+        {
             id: 1,
             title: "One Network Information Management System (ONIMS)",
             category: "Enterprise System / NGO",
