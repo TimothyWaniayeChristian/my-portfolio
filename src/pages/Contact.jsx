@@ -30,15 +30,15 @@ export default function Contact() {
         e.preventDefault();
         setLoading(true);
 
-        const fullPhone = `${selectedCode.value}${phone}`;
+        const fullPhone = phone ? `${selectedCode.value} ${phone}` : "";
         const formData = new FormData(form.current);
         formData.set("phone", fullPhone);
 
         emailjs
-            .sendForm(
+            .send(
                 "service_cl2zplh",
                 "template_szixux5",
-                form.current,
+                Object.fromEntries(formData),
                 "D46zM-i5AMylcU5C1"
             )
             .then(
@@ -46,6 +46,7 @@ export default function Contact() {
                     setSent(true);
                     setLoading(false);
                     form.current.reset();
+                    setPhone("");
 
                     toast.success("Message sent successfully!", {
                         style: {
