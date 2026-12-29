@@ -1,4 +1,4 @@
-import heroImg from "../assets/profile.jpg";
+import heroImg from "../assets/profile-light.jpg";
 
 export default function About() {
     return (
