@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Footer from "./components/Footer";
+import Analytics from "./components/Analytics";
 
 import About from "./pages/About";
 import Services from "./pages/Services";
@@ -17,6 +18,7 @@ const BlogPost = lazy(() => import("./pages/BlogPost"));
 function App() {
   return (
     <Router>
+      <Analytics />
       <div className="bg-black text-white min-h-screen font-sans scroll-smooth">
         <Navbar />
 
