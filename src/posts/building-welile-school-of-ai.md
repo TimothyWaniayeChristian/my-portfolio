@@ -1,37 +1,30 @@
 ---
-title: Building Welile School of AI for any phone
-date: 2026-12-22
+title: Welile School of AI Was Built for the Phone in Your Pocket
+date: 2026-12-29
 category: Projects
-summary: What goes into an online school that has to work on a small phone, a slow connection, and a tight data budget.
+summary: Everybody says AI is the future. Somebody still has to make it load on a small phone with 200 MB left.
 ---
 
-Welile School of AI teaches practical AI and digital skills online. It has 25 free courses, from AI Fundamentals and Digital Literacy to Farming with AI, and each one ends with a certificate. I work on it as a full-stack developer, and this post covers a few of the decisions behind it.
+There are many ways to learn about artificial intelligence in Kampala. You can attend a conference at a five-star hotel, collect a lanyard and go home with a tote bag. You can ask that one friend who discovered ChatGPT before the rest of us and has been unbearable ever since.
+
+Or you can take out your phone.
+
+That last one is the idea behind Welile School of AI, an online school I work on as a full-stack developer. It has 25 free courses, from AI Fundamentals and Digital Literacy to Farming with AI, and each one ends with a certificate. Yes, free. I know how suspicious that word sounds in this city.
 
 ![The Welile School of AI home page](/images/welile.jpg)
 
-## The phone comes first
+Now, developers have a bad habit, and I will admit I am not innocent. We build things on big screens with good internet, admire our own work and then act surprised when it struggles on the phone of the person it was meant for. So here the small screen comes first. Every lesson, quiz and certificate has to work on a basic smartphone. If you own a laptop, congratulations, it works there too.
 
-You don't need a computer to take a course. Every lesson, quiz and certificate has to work on a basic smartphone, so the phone screen is the main version of the site.
+Then there is the matter of data.
 
-## Data costs money
+Video is the heaviest part of any online course, and a bundle has a way of finishing just when the teacher is getting to the point. That is why a learner can switch a lesson to audio only and read the notes instead. You keep the lesson, and you keep enough data to argue about football afterwards. As a Manchester United fan, I consider this an essential service.
 
-Video is the heaviest part of any online course. Learners can switch a lesson to audio only and read the notes instead, which uses far less data.
+People also learn differently. Some of us need a teacher, a fixed time and a little fear. For them there are live classes on Wednesdays and Fridays at 2 PM, with an optional WhatsApp reminder, because knowing Ugandans, "I forgot" was always going to be the first excuse. Others only find peace late at night, when the house is quiet and the boss has stopped calling. For them the self-paced lessons are open at any hour. Attend the live class and those lessons are marked as done, so you can mix the two without repeating yourself.
 
-## Two ways to learn
+The part I would defend at any bar in Kampala is the certificate. Anybody with a printer and enough confidence can produce one, which is exactly the problem. So each Welile certificate carries a QR code and a public link that shows whether it is real. An employer does not have to take your word for it. They can simply check.
 
-Some people want a teacher and a fixed time. Others study late at night after work. The school supports both:
+For my fellow developers, who have been waiting patiently for this paragraph: the learner site and the admin portal are built with React and TypeScript, the backend runs on Node.js, and Supabase handles the database and sign-in. For everyone else, it means you press the button and the lesson opens.
 
-- Live classes on Wednesdays and Fridays at 2 pm, with an optional WhatsApp reminder before each one
-- Self-paced lessons that can be taken at any time
+That is really the whole point. The future can have all the conferences it wants, but it should also open on the phone you already have.
 
-If you attend the live class, those lessons are marked as done, so you can mix the two.
-
-## A certificate people can check
-
-A certificate is only useful if an employer can trust it. Each one has a QR code and a public link that shows whether it is real.
-
-## What it is built with
-
-The learner site and the admin portal are built with React and TypeScript. The backend uses Node.js, with Supabase for the database and sign-in.
-
-You can take a course for free at [welileschoolofai.org](https://www.welileschoolofai.org/). If you are building something similar, [get in touch](/contact).
+You can start a course at [welileschoolofai.org](https://www.welileschoolofai.org/), and if you are building something similar, [talk to me](/contact). No lanyard required.
